@@ -7853,6 +7853,23 @@
       "pnl_dollars": 880.0,
       "reasoning": "HTF=bearish | FVG=False | VWAP=True | Fib=0.5 | session=True | confluence=2/3 | rejection=True",
       "be_moved": true
+    },
+    {
+      "id": "6e0534dd",
+      "strategy": "strat4",
+      "direction": "long",
+      "entry": 27052.0,
+      "sl": 26960.0,
+      "tp": 27236.0,
+      "contracts": 1,
+      "status": "open",
+      "entry_time": "2026-11-30T00:45:53.314460-05:00",
+      "exit_price": null,
+      "exit_time": null,
+      "pnl_points": null,
+      "pnl_dollars": null,
+      "reasoning": "15m structure=bullish | DOL=asia_high @ 27120.00 | VWAP tap @ 27076.87 | FVG=bullish [26948.25\u201327072.00]",
+      "be_moved": false
     }
   ]
 }
