@@ -7859,7 +7859,7 @@
       "strategy": "strat4",
       "direction": "long",
       "entry": 27052.0,
-      "sl": 26960.0,
+      "sl": 27052.0,
       "tp": 27236.0,
       "contracts": 1,
       "status": "open",
@@ -7869,7 +7869,7 @@
       "pnl_points": null,
       "pnl_dollars": null,
       "reasoning": "15m structure=bullish | DOL=asia_high @ 27120.00 | VWAP tap @ 27076.87 | FVG=bullish [26948.25\u201327072.00]",
-      "be_moved": false
+      "be_moved": true
     },
     {
       "id": "e9baa67e",
