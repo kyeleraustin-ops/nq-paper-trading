@@ -39,7 +39,7 @@
       "wins": 48,
       "losses": 122,
       "breakevens": 56,
-      "total_trades": 226,
+      "total_trades": 227,
       "win_rate": 0.282
     },
     "strat2": {
@@ -94,6 +94,11 @@
       "win_rate": 0.522
     }
   },
-  "open_trades": [],
-  "last_updated": "2026-11-30"
+  "open_trades": [
+    {
+      "id": "f089adb9",
+      "strategy": "strat1"
+    }
+  ],
+  "last_updated": "2026-12-07"
 }

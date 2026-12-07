@@ -7887,6 +7887,23 @@
       "pnl_dollars": 0.0,
       "reasoning": "15m structure=bullish | DOL=asia_high @ 27120.00 | VWAP rebalance (extended 3 bars past \u00b11SD) | FVG=bullish [26948.25\u201327072.00] | VWAP=27076.74",
       "be_moved": true
+    },
+    {
+      "id": "f089adb9",
+      "strategy": "strat1",
+      "direction": "short",
+      "entry": 26829.75,
+      "sl": 26972.25,
+      "tp": 26544.75,
+      "contracts": 1,
+      "status": "open",
+      "entry_time": "2026-12-07T03:13:23.816644-05:00",
+      "exit_price": null,
+      "exit_time": null,
+      "pnl_points": null,
+      "pnl_dollars": null,
+      "reasoning": "HTF=bearish | FVG=False | VWAP=True | Fib=0.5 | session=True | confluence=2/3 | rejection=True",
+      "be_moved": false
     }
   ]
 }
