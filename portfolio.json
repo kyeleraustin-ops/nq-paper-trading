@@ -24,23 +24,23 @@
     },
     "my_day_trade": {
       "name": "Structure + VWAP Reclaim (Claude)",
-      "balance": 46501.6,
-      "pnl": -3498.4,
-      "wins": 11,
+      "balance": 48671.6,
+      "pnl": -1328.4,
+      "wins": 12,
       "losses": 23,
       "breakevens": 10,
       "total_trades": 45,
-      "win_rate": 0.324
+      "win_rate": 0.343
     },
     "strat1": {
       "name": "HTF Flow + Session Levels + Confluence (User S1)",
-      "balance": 58020.0,
-      "pnl": 8020.0,
-      "wins": 49,
+      "balance": 62880.0,
+      "pnl": 12880.0,
+      "wins": 50,
       "losses": 122,
       "breakevens": 56,
       "total_trades": 228,
-      "win_rate": 0.287
+      "win_rate": 0.291
     },
     "strat2": {
       "name": "FVG + VWAP Absorption (User S2)",
@@ -94,15 +94,6 @@
       "win_rate": 0.522
     }
   },
-  "open_trades": [
-    {
-      "id": "a2651f1c",
-      "strategy": "strat1"
-    },
-    {
-      "id": "530341ed",
-      "strategy": "my_day_trade"
-    }
-  ],
+  "open_trades": [],
   "last_updated": "2026-12-17"
 }
