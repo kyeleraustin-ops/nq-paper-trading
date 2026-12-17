@@ -7938,6 +7938,23 @@
       "pnl_dollars": 4290.0,
       "reasoning": "HTF=bullish | VWAP reclaim | FVG=bullish | absorption=False | rejection=True",
       "be_moved": true
+    },
+    {
+      "id": "67ce5237",
+      "strategy": "smt_dol",
+      "direction": "long",
+      "entry": 26976.0,
+      "sl": 26963.5,
+      "tp": 27001.0,
+      "contracts": 2,
+      "status": "open",
+      "entry_time": "2026-12-17T06:56:13.243078-05:00",
+      "exit_price": null,
+      "exit_time": null,
+      "pnl_points": null,
+      "pnl_dollars": null,
+      "reasoning": "HTF=bullish | DOL=wickless_high@26992.00 | Fib=0.5 | FVG15m=bullish | 1mSMT=bullish | disp=[iob:False cisd:False ifvg:True]",
+      "be_moved": false
     }
   ]
 }
