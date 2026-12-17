@@ -7927,7 +7927,7 @@
       "strategy": "strat2",
       "direction": "long",
       "entry": 26821.5,
-      "sl": 26714.25,
+      "sl": 26821.5,
       "tp": 27036.0,
       "contracts": 1,
       "status": "open",
@@ -7937,7 +7937,7 @@
       "pnl_points": null,
       "pnl_dollars": null,
       "reasoning": "HTF=bullish | VWAP reclaim | FVG=bullish | absorption=False | rejection=True",
-      "be_moved": false
+      "be_moved": true
     }
   ]
 }
