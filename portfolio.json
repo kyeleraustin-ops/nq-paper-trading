@@ -14,13 +14,13 @@
   "strategies": {
     "smt_dol": {
       "name": "HTF SMT + DOL Priority",
-      "balance": 50750.0,
-      "pnl": 750.0,
-      "wins": 2,
+      "balance": 51750.0,
+      "pnl": 1750.0,
+      "wins": 3,
       "losses": 7,
       "breakevens": 0,
       "total_trades": 10,
-      "win_rate": 0.222
+      "win_rate": 0.3
     },
     "my_day_trade": {
       "name": "Structure + VWAP Reclaim (Claude)",
@@ -98,10 +98,6 @@
     {
       "id": "a2651f1c",
       "strategy": "strat1"
-    },
-    {
-      "id": "67ce5237",
-      "strategy": "smt_dol"
     }
   ],
   "last_updated": "2026-12-17"
