@@ -7961,7 +7961,7 @@
       "strategy": "my_day_trade",
       "direction": "long",
       "entry": 26956.25,
-      "sl": 26902.0,
+      "sl": 26956.25,
       "tp": 27064.75,
       "contracts": 1,
       "status": "open",
@@ -7971,7 +7971,7 @@
       "pnl_points": null,
       "pnl_dollars": null,
       "reasoning": "15m structure=bullish | VWAP=26951.75 | near VWAP | rejection=True",
-      "be_moved": false
+      "be_moved": true
     }
   ]
 }
