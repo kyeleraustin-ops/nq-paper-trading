@@ -7955,6 +7955,23 @@
       "pnl_dollars": 1000.0,
       "reasoning": "HTF=bullish | DOL=wickless_high@26992.00 | Fib=0.5 | FVG15m=bullish | 1mSMT=bullish | disp=[iob:False cisd:False ifvg:True]",
       "be_moved": true
+    },
+    {
+      "id": "530341ed",
+      "strategy": "my_day_trade",
+      "direction": "long",
+      "entry": 26956.25,
+      "sl": 26902.0,
+      "tp": 27064.75,
+      "contracts": 1,
+      "status": "open",
+      "entry_time": "2026-12-17T09:35:45.849009-05:00",
+      "exit_price": null,
+      "exit_time": null,
+      "pnl_points": null,
+      "pnl_dollars": null,
+      "reasoning": "15m structure=bullish | VWAP=26951.75 | near VWAP | rejection=True",
+      "be_moved": false
     }
   ]
 }

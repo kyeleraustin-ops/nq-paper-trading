@@ -29,7 +29,7 @@
       "wins": 11,
       "losses": 23,
       "breakevens": 10,
-      "total_trades": 44,
+      "total_trades": 45,
       "win_rate": 0.324
     },
     "strat1": {
@@ -98,6 +98,10 @@
     {
       "id": "a2651f1c",
       "strategy": "strat1"
+    },
+    {
+      "id": "530341ed",
+      "strategy": "my_day_trade"
     }
   ],
   "last_updated": "2026-12-17"
