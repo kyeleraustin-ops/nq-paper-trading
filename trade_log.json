@@ -7944,7 +7944,7 @@
       "strategy": "smt_dol",
       "direction": "long",
       "entry": 26976.0,
-      "sl": 26963.5,
+      "sl": 26976.0,
       "tp": 27001.0,
       "contracts": 2,
       "status": "open",
@@ -7954,7 +7954,7 @@
       "pnl_points": null,
       "pnl_dollars": null,
       "reasoning": "HTF=bullish | DOL=wickless_high@26992.00 | Fib=0.5 | FVG15m=bullish | 1mSMT=bullish | disp=[iob:False cisd:False ifvg:True]",
-      "be_moved": false
+      "be_moved": true
     }
   ]
 }
