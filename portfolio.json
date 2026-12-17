@@ -49,7 +49,7 @@
       "wins": 15,
       "losses": 30,
       "breakevens": 14,
-      "total_trades": 59,
+      "total_trades": 60,
       "win_rate": 0.333
     },
     "swing": {
@@ -98,6 +98,10 @@
     {
       "id": "a2651f1c",
       "strategy": "strat1"
+    },
+    {
+      "id": "791c0908",
+      "strategy": "strat2"
     }
   ],
   "last_updated": "2026-12-17"
