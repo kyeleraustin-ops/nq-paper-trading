@@ -8091,6 +8091,23 @@
       "pnl_dollars": null,
       "reasoning": "15m structure=bearish | DOL=london_low @ 27766.50 | tap=+1SD @ 27839.61 | absorption=True | no FVG required",
       "be_moved": false
+    },
+    {
+      "id": "d7dc5c8f",
+      "strategy": "strat4",
+      "direction": "short",
+      "entry": 27835.25,
+      "sl": 27845.75,
+      "tp": 27814.25,
+      "contracts": 2,
+      "status": "open",
+      "entry_time": "2026-12-22T16:13:16.419715-05:00",
+      "exit_price": null,
+      "exit_time": null,
+      "pnl_points": null,
+      "pnl_dollars": null,
+      "reasoning": "15m structure=bearish | DOL=london_low @ 27766.50 | VWAP tap @ 27758.23 | FVG=bearish [27834.25\u201327849.50]",
+      "be_moved": false
     }
   ]
 }
