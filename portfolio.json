@@ -24,13 +24,13 @@
     },
     "my_day_trade": {
       "name": "Structure + VWAP Reclaim (Claude)",
-      "balance": 48671.6,
-      "pnl": -1328.4,
+      "balance": 48021.6,
+      "pnl": -1978.4,
       "wins": 12,
-      "losses": 23,
+      "losses": 24,
       "breakevens": 10,
       "total_trades": 46,
-      "win_rate": 0.343
+      "win_rate": 0.333
     },
     "strat1": {
       "name": "HTF Flow + Session Levels + Confluence (User S1)",
@@ -95,10 +95,6 @@
     }
   },
   "open_trades": [
-    {
-      "id": "c3089c6d",
-      "strategy": "my_day_trade"
-    },
     {
       "id": "39ec2709",
       "strategy": "strat1"
