@@ -65,23 +65,23 @@
     },
     "strat4": {
       "name": "Structure + DOL + VWAP Tap + FVG (S4)",
-      "balance": 52555.0,
-      "pnl": 2555.0,
+      "balance": 52135.0,
+      "pnl": 2135.0,
       "wins": 7,
-      "losses": 19,
+      "losses": 20,
       "breakevens": 9,
       "total_trades": 36,
-      "win_rate": 0.269
+      "win_rate": 0.259
     },
     "strat5": {
       "name": "Structure + DOL + VWAP/Band Tap + Absorption (S5)",
-      "balance": 58990.0,
-      "pnl": 8990.0,
+      "balance": 58355.0,
+      "pnl": 8355.0,
       "wins": 12,
-      "losses": 15,
+      "losses": 16,
       "breakevens": 12,
       "total_trades": 40,
-      "win_rate": 0.444
+      "win_rate": 0.429
     },
     "strat6": {
       "name": "Structure + DOL + VWAP Rebalance + FVG (S6)",
@@ -98,14 +98,6 @@
     {
       "id": "39ec2709",
       "strategy": "strat1"
-    },
-    {
-      "id": "142eed84",
-      "strategy": "strat5"
-    },
-    {
-      "id": "d7dc5c8f",
-      "strategy": "strat4"
     }
   ],
   "last_updated": "2026-12-22"
