@@ -8046,7 +8046,7 @@
       "strategy": "my_day_trade",
       "direction": "short",
       "entry": 27795.0,
-      "sl": 27802.0,
+      "sl": 27795.0,
       "tp": 27781.0,
       "contracts": 4,
       "status": "open",
@@ -8056,7 +8056,7 @@
       "pnl_points": null,
       "pnl_dollars": null,
       "reasoning": "15m structure=bearish | VWAP=27754.61 | near VWAP | rejection=True",
-      "be_moved": false
+      "be_moved": true
     }
   ]
 }
