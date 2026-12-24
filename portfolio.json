@@ -38,8 +38,8 @@
       "pnl": 12985.0,
       "wins": 51,
       "losses": 123,
-      "breakevens": 95,
-      "total_trades": 270,
+      "breakevens": 96,
+      "total_trades": 271,
       "win_rate": 0.293
     },
     "strat2": {
@@ -48,8 +48,8 @@
       "pnl": 31545.0,
       "wins": 16,
       "losses": 30,
-      "breakevens": 53,
-      "total_trades": 100,
+      "breakevens": 54,
+      "total_trades": 101,
       "win_rate": 0.348
     },
     "swing": {
@@ -96,11 +96,11 @@
   },
   "open_trades": [
     {
-      "id": "30cfc010",
+      "id": "f88501ac",
       "strategy": "strat1"
     },
     {
-      "id": "1f363ccf",
+      "id": "c65c6bfe",
       "strategy": "strat2"
     }
   ],
