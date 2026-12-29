@@ -9638,6 +9638,23 @@
       "pnl_dollars": -470.0,
       "reasoning": "HTF=bullish | VWAP reclaim | FVG=bullish | absorption=False | rejection=True",
       "be_moved": false
+    },
+    {
+      "id": "8d3e8bda",
+      "strategy": "strat1",
+      "direction": "long",
+      "entry": 28017.75,
+      "sl": 27996.5,
+      "tp": 28060.25,
+      "contracts": 1,
+      "status": "open",
+      "entry_time": "2026-12-29T15:31:44.114632-05:00",
+      "exit_price": null,
+      "exit_time": null,
+      "pnl_points": null,
+      "pnl_dollars": null,
+      "reasoning": "HTF=bullish | FVG=False | VWAP=True | Fib=0.5 | session=True | confluence=2/3 | rejection=True",
+      "be_moved": false
     }
   ]
 }
