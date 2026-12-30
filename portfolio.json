@@ -34,13 +34,13 @@
     },
     "strat1": {
       "name": "HTF Flow + Session Levels + Confluence (User S1)",
-      "balance": 60645.0,
-      "pnl": 10645.0,
+      "balance": 60185.0,
+      "pnl": 10185.0,
       "wins": 52,
-      "losses": 130,
+      "losses": 131,
       "breakevens": 100,
       "total_trades": 283,
-      "win_rate": 0.286
+      "win_rate": 0.284
     },
     "strat2": {
       "name": "FVG + VWAP Absorption (User S2)",
@@ -94,11 +94,6 @@
       "win_rate": 0.522
     }
   },
-  "open_trades": [
-    {
-      "id": "64e4c0fb",
-      "strategy": "strat1"
-    }
-  ],
+  "open_trades": [],
   "last_updated": "2026-12-29"
 }
